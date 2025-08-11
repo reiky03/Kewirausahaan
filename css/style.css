@@ -1,0 +1,36 @@
+.bg {
+    background: url(../img/Gradient-4s-1280px.png);
+    background-size: cover;
+}
+
+.hover:hover{
+    transform: scale(0.95);
+    transition: all 0.4s ease-in-out;
+}
+.nav-link:hover{
+    border-top: 2px solid;
+    border-bottom: 2px solid;
+    border-radius: 10%;
+    border-top-color: crimson;
+    border-bottom-color: green;
+    transform: scale(0.9);
+    transition: all 0.2s ease-out;
+}
+.btn:is(:hover, :focus){
+    background-color:rgb(65, 152, 123);
+    letter-spacing: 2px;
+    transform: translateX(2px);
+}
+.mg{
+    margin-top: 10%;
+    margin-bottom: 6%;
+}
+.m1{
+    margin-bottom: 16%;
+}
+.m{
+    margin-bottom: 10%;
+}
+.radius{
+    border-radius: 40%;
+}
